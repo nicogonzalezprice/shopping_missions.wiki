@@ -5,15 +5,13 @@ Here, we create multiple ETL to classify our members and check the differences b
 1. **[[Shopping missions classification:](https://pricesmart.domo.com/datacenter/dataflows/7903/graph)](https://pricesmart.domo.com/datacenter/dataflows/7903/graph)** 
 
 First, we extract the account number from the membership_number field: LEFT(Membership_number,10)
-
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/7d25686c-eb27-4c2c-a433-c4894b309875/Untitled.png)
+![image](https://user-images.githubusercontent.com/107703243/188204101-2c2db1d4-724f-4862-bfb2-d091dcc19a93.png)
 
 Then, types per membership is a function to count how many transactions on each type has each account/card 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/eb816b08-4f76-4bff-9dd6-efdd8f83eb05/Untitled.png)
+![image](https://user-images.githubusercontent.com/107703243/188204145-033b99ff-fafe-43ed-953c-c3e6b647de57.png)
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2f5ce091-a117-4d9e-8185-ace940c85248/Untitled.png)
-
+![image](https://user-images.githubusercontent.com/107703243/188204177-08b5ca7c-78ab-44c4-987a-af7b0dce7943.png)
 Then we group them by membership and count how many distinct types of transactions each one:
 
 ![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/d61fd5b9-de3b-4b6d-9908-25787d6f6d20/Untitled.png)
