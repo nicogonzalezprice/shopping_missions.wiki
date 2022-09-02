@@ -36,3 +36,20 @@ Then we have to bring the membership information to know the fields as a cluster
 
 
 We have done the same process to accounts instead of "cards" on the same ETL
+
+
+## SM_classification+Detail
+
+[https://pricesmart.domo.com/datacenter/dataflows/7962/details](https://pricesmart.domo.com/datacenter/dataflows/7962/details)
+
+This ETL is just a join to see the behavior of members, as know which items, areas, categories, etc  
+
+ 
+
+![image](https://user-images.githubusercontent.com/107703243/188209763-7961c0ef-8f72-4dd8-a604-a51e8989760c.png)
+
+## SM_classification+Header
+
+Also, we add the transactions header to know data such as visits, AVG tickets, etc
+
+![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0b8cc2af-56ad-445b-9ff5-2d4eddab3f0f/Untitled.png)
