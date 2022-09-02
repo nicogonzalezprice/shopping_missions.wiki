@@ -12,25 +12,25 @@ Categories:
 
 To take the categories by which we are going to be guided, we take the column "L3", and if it is not assigned, we take the column "L2", if L2 it is not assigned, then L1, and if not, “Category name EN”, and if it is null too, we will filter this products from Detail dataset
 
-![image](https://user-images.githubusercontent.com/107703243/188203379-846a2e4b-14be-4c82-a043-a7511506109c.png)
+![image](https://user-images.githubusercontent.com/107703243/188203532-311f0a5c-2b31-4b81-bb66-13351e588de6.png)
 
 
 ### Grouping by transactions
 
 We group by transaction and count the different categories per transaction.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a2538cd2-5525-429d-a9f9-2d4c0c61a14a/Untitled.png)
+![image](https://user-images.githubusercontent.com/107703243/188203563-71867bca-9f85-4b35-b0de-48f651520c27.png)
 
 ### Naming mission:
 
 Is a function to take the number of different categories and name on each case 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/f0cea758-fdf1-4881-a8a4-e342621842e0/Untitled.png)
+![image](https://user-images.githubusercontent.com/107703243/188203607-e3287d33-9491-45e6-a135-7012c8628d7d.png)
 
 Having the transactions categorized by “Shop_mission”, we simply add 3 datasets: “PROD_pos_transactions_header”, to have more detail on memberships, total cost, club code, etc.
 "DICT_club_and_country_names", to be able to group later by country
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/463a8dbe-1d7c-4e0b-ba3f-4639573b62e9/Untitled.png)
+![image](https://user-images.githubusercontent.com/107703243/188203675-4bd9f133-f155-4118-b937-9d89c00d682a.png)
 
 **TRIM Membership:** delete the white spaces on Membership field in case exists.
 
