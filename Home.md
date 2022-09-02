@@ -13,6 +13,7 @@ Categories:
 
 To take the categories by which we are going to be guided, we take the column "L3", and if it is not assigned, we take the column "L2", if L2 it is not assigned, then L1, and if not, “Category name EN”, and if it is null too, we will filter these products from Detail dataset
 
+![image](https://user-images.githubusercontent.com/107703243/188203065-780d6c0d-9270-460e-a6b7-a3d5e81eb178.png)
 
 
 ### Grouping by transactions
