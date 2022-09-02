@@ -4,6 +4,7 @@ Welcome to the shopping_missions wiki!
 Datasets used:
 
 The main dataset that we used is PROD_pos_transaction_detail, and we added ITEM_MASTER_COMPLETE to bring the categories of each item.
+![image](https://user-images.githubusercontent.com/107703243/188195052-1c71fdcc-461a-4b43-9381-41dae1aa859b.png)
 
 **TRIM_L3**:  Trim is a function to delete the white spaces on L1, L2, L3 column
 
@@ -11,7 +12,7 @@ Categories:
 
 To take the categories by which we are going to be guided, we take the column "L3", and if it is not assigned, we take the column "L2", if L2 it is not assigned, then L1, and if not, “Category name EN”, and if it is null too, we will filter this products from Detail dataset
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/b3384e0a-47ea-4ed0-bff7-e491362f8891/Untitled.png)
+
 
 ### Grouping by transactions
 
