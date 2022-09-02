@@ -4,13 +4,14 @@ Welcome to the shopping_missions wiki!
 Datasets used:
 
 The main dataset that we used is PROD_pos_transaction_detail, and we added ITEM_MASTER_COMPLETE to bring the categories of each item.
+
 ![image](https://user-images.githubusercontent.com/107703243/188195052-1c71fdcc-461a-4b43-9381-41dae1aa859b.png)
 
 **TRIM_L3**:  Trim is a function to delete the white spaces on L1, L2, L3 column
 
 Categories: 
 
-To take the categories by which we are going to be guided, we take the column "L3", and if it is not assigned, we take the column "L2", if L2 it is not assigned, then L1, and if not, “Category name EN”, and if it is null too, we will filter this products from Detail dataset
+To take the categories by which we are going to be guided, we take the column "L3", and if it is not assigned, we take the column "L2", if L2 it is not assigned, then L1, and if not, “Category name EN”, and if it is null too, we will filter these products from Detail dataset
 
 
 
@@ -24,6 +25,6 @@ Having the transactions categorized by “Shop_mission”, we simply add 3 datas
 "DICT_club_and_country_names", to be able to group later by country
 And finally “PROD_pos_transaciton_header” to identify if the transaction is online or not.
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/463a8dbe-1d7c-4e0b-ba3f-4639573b62e9/Untitled.png)
+
 
 With all this information compiled into the output-dataset: “**Shopping_missions**” where we are going to do all the analysis building a [[dashboard](https://pricesmart.domo.com/page/1623831331)](https://pricesmart.domo.com/page/1623831331) for it.
