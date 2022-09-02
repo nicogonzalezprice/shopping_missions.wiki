@@ -42,12 +42,12 @@ Having the transactions categorized by “Shop_mission”, we simply add 3 datas
 
 **is_online_order**: 
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3a68bf53-f78b-4ca3-b2e5-f2febc2f22b4/Untitled.png)
+![image](https://user-images.githubusercontent.com/107703243/188203781-880ae4de-2195-40fc-8f5c-489dc1199edc.png)
 
  
 
-Finally, we replicated the same ETL 2 times more but we changed the date filteron each one, so we have 3 datasets: Shopping missions pre covid, Shopping_missions_covid, and then Shopping missions post covid and create a new one called Shopping_missions. 
+Finally, we replicated the same ETL 2 times more but we changed the date filter on each one, so we have 3 datasets: Shopping missions pre covid, Shopping_missions_covid, and then Shopping missions post covid and create a new one called Shopping_missions. 
 
- We have to do this because the datasets are too large to run just once time
+ We have to do this because the datasets are too large to run just once a time
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/6bbbd9dd-2fd6-4179-8e48-ec9e31f3c69e/Untitled.png)
+![image](https://user-images.githubusercontent.com/107703243/188203835-e27aba73-6427-4d35-8653-ecf1c5b829a9.png)
