@@ -32,3 +32,4 @@ Then we create a field to recognize each classification, and then we append it a
 ![image](https://user-images.githubusercontent.com/107703243/188204637-eeae682a-2aca-40f6-bf0a-21cf3305ae71.png)
 
 Then we have to bring the membership information to know the fields as a cluster, block_status, country name
+![image](https://user-images.githubusercontent.com/107703243/188204725-c48e6327-9317-4579-b226-9dbf65e5016c.png)
