@@ -50,6 +50,6 @@ This ETL is just a join to see the behavior of members, as know which items, are
 
 ## SM_classification+Header
 
-Also, we add the transactions header to know data such as visits, AVG tickets, etc
+Also, we add the "transactions_header" to know data such as visits, AVG tickets, etc
 
-![Untitled](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0b8cc2af-56ad-445b-9ff5-2d4eddab3f0f/Untitled.png)
+![image](https://user-images.githubusercontent.com/107703243/188210070-ee392dfd-02c5-4faf-a159-d279bcb74f81.png)
