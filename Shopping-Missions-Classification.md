@@ -33,3 +33,6 @@ Then we create a field to recognize each classification, and then we append it a
 
 Then we have to bring the membership information to know the fields as a cluster, block_status, country name
 ![image](https://user-images.githubusercontent.com/107703243/188204725-c48e6327-9317-4579-b226-9dbf65e5016c.png)
+
+
+We have done the same process to accounts instead of "cards" on the same ETL
